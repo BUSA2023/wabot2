@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-hq-radio-bot",
+  "version": "3.0.0",
+  "description": "WhatsApp High-Quality Radio Bot with Live Web Radio, Anti-Link/NSFW Guard, and Render Keep-Alive",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "@hapi/boom": "^10.0.1",
+    "express": "^4.19.2",
+    "pino": "^9.3.2",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "axios": "^1.7.4"
+  }
+}
